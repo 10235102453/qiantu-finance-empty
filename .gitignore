@@ -1,0 +1,15 @@
+/vendor/
+/node_modules/
+/.env
+/database/database.sqlite
+/database/database.sqlite-journal
+/database/database.sqlite-wal
+/database/database.sqlite-shm
+/storage/*.key
+/storage/framework/
+/storage/logs/
+/.phpunit.result.cache
+/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
